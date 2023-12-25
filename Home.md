@@ -19,4 +19,4 @@ That's it for now, I hope this repository might help you with some of the puzzle
 
 # Puzzle Solutions
 ## 2023
-- [Day 1: Word Mangle](2023/1/README.md)
+- [Day 1: Word Mangle](https://github.com/scorixear/AdventOfCode/wiki/2023-Day-1:-Word-Mangle)
